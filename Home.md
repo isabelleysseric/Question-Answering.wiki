@@ -116,6 +116,7 @@
     <li><b>word_list</b>: Une liste des mots principaux de la question reçu en la segmentant.</li>
     <code>Question words: ['president', 'united', 'states]</code>
 </ul>
+<br/>
 
 <p>Pour la liste des mots principaux de la question, on a supprimé les mots inutiles comme les mots outils (stopwords), les symboles de ponctuation, les déterminants et les verbes auxiliaires comme “être” et “avoir” et on s’est assuré de renvoyer une liste de mots en minuscules.</p>
 <code> &nbsp;  &nbsp; [ 'who', 'is', 'the', 'president', 'of', 'the', 'united', 'states', '?' ]</code><br/>
