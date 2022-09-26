@@ -5,10 +5,9 @@
 
 
 [Question-Answering](https://github.com/isabelleysseric/Question-Answering) (GitHub)&nbsp; • &nbsp;[Wiki Question-Answering](https://github.com/isabelleysseric/Question-Answering/wiki) (Wiki) 
-
+<br/>
 
 ## Introduction
-<br/>
 
 ### Mise en situation
 <p>Nous avons choisi de faire la question #3 de l’énoncé du travail pratique #3. Celle-ci demandait de reproduire le système de questions/réponses dans le langage Java du livre Taming Text [01] et de le reproduire en Python.</p>
@@ -204,27 +203,29 @@
 
 ### Étape 5 – Évaluation des réponses
 <p>Prendre le temps d’essayer beaucoup de questions diverses et d’examiner les réponses pour s’assurer d’avoir un système beaucoup plus robuste et éviter d’avoir trop de réponses inattendues.</p>
+<br/>
 
 ## Annexes - Résultats
 <p>Exemple d’un document du corpus :</p>
 <p><b>0.txt</b></p>
-<p><code>Image CRPD members svg thumb right px Signatories to the Convention on the Rights of Persons with Disabilities The Convention on the Rights of Persons with Disabilities is an international agreement to protect the rights and Liberty freedom of people with Disability disabilities The Convention was based on international human rights law international human rights laws that were created after the Universal Declaration of Human Rights was Ratification ratified The Convention was adopted by the United Nations General Assembly on December and has been in effect since May Up to December countries have ratified the Convention As of December the European Union has collectively ratified the Convention Part of the Convention includes meetings to make sure the Convention is being followed People with disabilities can also take part in these meetings</code></p><br/>
-<br/>
+<p>
+  <img src="https://github.com/isabelleysseric/Question-Answering/blob/master/images/nlp-qa-annexe0.png" />
+</p>
 <p><b>Création de la liste de documents...</b></p>
-<p><code>list_docs[1]:</code> <code>{'title': 'Doc1', 'content': 'A Prime minister manages the politics of a country With countries that have king s and queen s or they may be in day to day charge but taking orders from the president as in France Countries with a Prime Minister ', 'path': '1.txt'}</code></p><br/>
-<br/>
-<p><b>Création de l'index inversé...</b></p>
-<p>Nombre de documents dans l'index inversé: 69998</p><br/>
-<br/>
-<p><b>L'index inversé...</b></p>
 <p>
   <img src="https://github.com/isabelleysseric/Question-Answering/blob/master/images/nlp-qa-annexe1.png" />
 </p>
-<br/>
-
-<p><b>Exemple d’exécution du système:</b></p>
+<p><b>Création de l'index inversé...</b></p>
 <p>
   <img src="https://github.com/isabelleysseric/Question-Answering/blob/master/images/nlp-qa-annexe2.png" />
+</p>
+<p><b>L'index inversé...</b></p>
+<p>
+  <img src="https://github.com/isabelleysseric/Question-Answering/blob/master/images/nlp-qa-annexe3.png" />
+</p>
+<p><b>Exemple d’exécution du système:</b></p>
+<p>
+  <img src="https://github.com/isabelleysseric/Question-Answering/blob/master/images/nlp-qa-annexe4.png" />
 </p>
 <br/>
 
