@@ -102,9 +102,9 @@
 <br/>
 
 <p>On accomplit cette tâche en utilisant un classificateur RNN avec une couche d’embedding, une couche de LSTM bidirectionnel et une couche Dense pour déterminer le type de question.</p>
-<code>L = 0 # Location H = 1 # Human N = 2 # Numeric E = 3 # Entity</code><br/>
-<code>Score:[[8.3583714e-03 9.8471791e-01 1.9226498e-04 5.6428262e-03 1.0886363e-03]]</code><br/>
-<code>Question Type: QuestionType.H</code><br/>
+<code>L = 0 # Location H = 1 # Human N = 2 # Numeric E = 3 # Entity</code><br/><br/>
+<code>Score:[[8.3583714e-03 9.8471791e-01 1.9226498e-04 5.6428262e-03 1.0886363e-03]]</code><br/><br/>
+<code>Question Type: QuestionType.H</code><br/><br/>
 <br/>
 
 ### Extraction des termes de requête
