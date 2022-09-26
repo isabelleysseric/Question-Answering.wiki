@@ -99,6 +99,7 @@
 <code>'R' : 2 # Numeric 'B' : 4 # Description</code><br/>
 <code>'M' : 2 # Numeric 'Y' : 2 # Description</code><br/>
 <code>'C' : 2 # Numeric 'X' : 3 # Entity</code><br/>
+<br/>
 
 <p>On accomplit cette tâche en utilisant un classificateur RNN avec une couche d’embedding, une couche de LSTM bidirectionnel et une couche Dense pour déterminer le type de question.</p>
 <code>L = 0 # Location H = 1 # Human N = 2 # Numeric E = 3 # Entity</code><br/>
@@ -139,10 +140,10 @@
 <p><i>( Voir fichier recherche_infos.py ou annexe - Résultats )</i></p>
 <p>À l’aide de l’algorithme inclue dans la librairie Whoosh, on attribue des scores à chaque passage et on récupère celui qui a le plus haut score. Elle nous trie les passages les plus probables de la requête en fonction du nombre de mots clé dans celui-ci.</p>
 <p>
-  <img src="https://github.com/isabelleysseric/Question-Answering/blob/master/images/nlp-qa-etape3-segmentation.png" />
+  <img src="https://github.com/isabelleysseric/Question-Answering/blob/master/images/nlp-qa-etape3-priorisation1.png" />
 </p> 
 <p>
-  <img src="https://github.com/isabelleysseric/Question-Answering/blob/master/images/nlp-qa-etape3-segmentation.png" />
+  <img src="https://github.com/isabelleysseric/Question-Answering/blob/master/images/nlp-qa-etape3-priorisation2.png" />
 </p>
 
 
