@@ -1,0 +1,1 @@
+[Etape 5 - Évaluation des réponses](https://github.com/isabelleysseric/Question-Answering/wiki#etape-5----%C3%89valuation-des-r%C3%A9ponses)
