@@ -36,7 +36,7 @@
 
 <p>Pour se faire, nous avons besoin d’organiser le corpus sous forme de liste de documents afin de faciliter l’indexation et de la stocker pour éviter de la reproduire à chaque exécution. Le fichier de cette liste se nomme list_docs.txt et se trouve dans le dossier principal. Chaque document est enregistré dans la forme:</p>
 <code>{"title": … , "content": … , "path": … }</code>
-
+<br/>
 <p>Ensuite, nous définissons un schéma pour ranger nos documents dans l’index inversé en passant le contenu des documents à l’analyseur de type stemming.</p>
 <code>stem = StemmingAnalyzer()</code><br/>
 <code>schema = Schema(</code><br/>
