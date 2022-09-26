@@ -1,0 +1,1 @@
+[Etape 3 - Recherche de passages](https://github.com/isabelleysseric/Question-Answering/wiki#etape-3----recherche-de-passages-textuels)
