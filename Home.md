@@ -157,15 +157,15 @@
 <br/>
 
 <p>Ici, nous avons la correspondance des entité-nommés de Spacy avec celle de notre classe QuestionType.</p>
-<code>'PERSON' : QuestionType.H 'LAW' : QuestionType.D</code></br>
-<code>'NORP' : QuestionType.L 'LANGUAGE' QuestionType.D</code></br>
-<code>'FAC' : QuestionType.L 'DATE' : QuestionType.N</code></br>
-<code>'ORG' : QuestionType.H 'TIME' : QuestionType.N</code></br>
-<code>'GPE' : QuestionType.L 'PERCENT' : QuestionType.N</code></br>
-<code>'LOC' : QuestionType.L 'MONEY' : QuestionType.N</code></br>
-<code>'PRODUCT' : QuestionType.E 'QUANTITY' : QuestionType.N</code></br>
-<code>'EVENT' : QuestionType.E 'ORDINAL' : QuestionType.N</code></br>
-<code>'WORK_OF_ART' : QuestionType.H 'CARDINAL' : QuestionType.D</code></br>
+<p><code>'PERSON' : QuestionType.H 'LAW' : QuestionType.D</code></p></br>
+<p><code>'NORP' : QuestionType.L 'LANGUAGE' QuestionType.D</code></p></br>
+<p><code>'FAC' : QuestionType.L 'DATE' : QuestionType.N</code></p></br>
+<p><code>'ORG' : QuestionType.H 'TIME' : QuestionType.N</code></p></br>
+<p><code>'GPE' : QuestionType.L 'PERCENT' : QuestionType.N</code></p></br>
+<p><code>'LOC' : QuestionType.L 'MONEY' : QuestionType.N</code></p></br>
+<p><code>'PRODUCT' : QuestionType.E 'QUANTITY' : QuestionType.N</code></p></br>
+<p><code>'EVENT' : QuestionType.E 'ORDINAL' : QuestionType.N</code></p></br>
+<p><code>'WORK_OF_ART' : QuestionType.H 'CARDINAL' : QuestionType.D</code></p></br>
 <br/>
 
 <p>Pour chaque extrait obtenu avec la librairie Whoosh,on regarde si une des NER (Entités nommées) correspond à celle de la question donnée en entrée. Si oui, l’extrait est donné comme réponse, sinon il passe à un autre extrait. Si aucun des extraits ne correspond au NER de la question alors, le système renvoie aucune réponse.</p>
