@@ -1,0 +1,1 @@
+[Etape 4 - Extraction de réponses](https://github.com/isabelleysseric/Question-Answering/wiki#etape-4----extraction-de-r%C3%A9ponses)
