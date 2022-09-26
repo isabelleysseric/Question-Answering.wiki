@@ -13,5 +13,5 @@
 * [Etape 2 - Traitement des questions](https://github.com/isabelleysseric/Question-Answering/wiki/Etape-2---Traitement-des-questions)]
 * [Etape 3 - Recherche de passages textuels](https://github.com/isabelleysseric/Question-Answering/wiki/Etape-3---Recherche-de-passages-textuels)
 * [Etape 4 - Extraction de réponses](https://github.com/isabelleysseric/Question-Answering/wiki/Etape-4---Extraction-de-r%C3%A9ponses)
-* [Etape 5 - Évaluation des réponses](https://github.com/isabelleysseric/Question-Answering/wiki/Etape-5----%C3%89valuation-des-r%C3%A9ponses)
+* [Etape 5 - Évaluation des réponses](https://github.com/isabelleysseric/Question-Answering/wiki/Etape-5---%C3%89valuation-des-r%C3%A9ponses)
 
