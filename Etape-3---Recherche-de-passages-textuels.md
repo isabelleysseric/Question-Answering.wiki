@@ -1,1 +1,24 @@
-[Etape 3 - Recherche de passages](https://github.com/isabelleysseric/Question-Answering/wiki#etape-3----recherche-de-passages-textuels)
+<code>Enter a question:</code> <code>Who is the president of the united states ?</code><br/>
+<code>Requête:</code> <code>(content:presid AND content:unit AND content:state)</code><br/>
+<code>Nombre de documents retourné:</code> <code>936</code><br/>
+<br/>
+
+### Segmentation
+<p><i>( Voir fichier recherche_infos.py ou annexe - Résultats )</i></p>
+<p>On utilise la fenêtre de mot (highlighting) de la librairie Whoosh. Elle nous sort les passages contenant les mots clé.</p>
+<p>
+  <img src="https://github.com/isabelleysseric/Question-Answering/blob/master/images/nlp-qa-etape3-segmentation.png" />
+</p>  
+<br/>
+
+### Priorisation des passages
+<p><i>( Voir fichier recherche_infos.py ou annexe - Résultats )</i></p>
+<p>À l’aide de l’algorithme inclue dans la librairie Whoosh, on attribue des scores à chaque passage et on récupère celui qui a le plus haut score. Elle nous trie les passages les plus probables de la requête en fonction du nombre de mots clé dans celui-ci.</p>
+<p>
+  <img src="https://github.com/isabelleysseric/Question-Answering/blob/master/images/nlp-qa-etape3-priorisation1.png" />
+</p> 
+<p>
+  <img src="https://github.com/isabelleysseric/Question-Answering/blob/master/images/nlp-qa-etape3-priorisation2.png" />
+</p>
+
+
