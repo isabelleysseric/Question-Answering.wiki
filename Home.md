@@ -32,6 +32,7 @@
 <code> &nbsp; &nbsp; 1.txt</code><br/>
 <code> &nbsp; &nbsp; 2.txt</code><br/>
 <code> &nbsp; &nbsp; 3.txt</code><br/>
+<br/>
 
 <p>Pour se faire, nous avons besoin d’organiser le corpus sous forme de liste de documents afin de faciliter l’indexation et de la stocker pour éviter de la reproduire à chaque exécution. Le fichier de cette liste se nomme list_docs.txt et se trouve dans le dossier principal. Chaque document est enregistré dans la forme:</p>
 <code>{"title": … , "content": … , "path": … }</code>
@@ -43,14 +44,14 @@
 <code> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; content = TEXT(analyzer=stem, stored=True),</code><br/>
 <code> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; path = ID(unique=True, stored=True)</code><br/>
 <code> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; )</code><br/>
-
+<br/>
 <p>Puis une boucle nous permet d’indexer tous les documents du corpus selon le schéma définit plus tôt.</p>
 <code>for doc in list_docs:</code><br/>
 <code> &nbsp; &nbsp; writer.add_document( title = doc["title"],</code><br/>
 <code> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; content = doc["content"],</code><br/>
 <code> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; path = doc["path"]</code><br/>
 <code> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; )</code><br/>
-
+<br/>
 <p>Et pour finir, en visualisant quelques lignes de l’index inversé, on a constaté que 2 documents, le <code>7678.txt</code> et le <code>29468.txt</code>, étaient soient l’alphabet en majuscule en 12 répétitions, soit des combinaisons de lettres alphabétiques d’au plus 3 lettres. On a pris la décision de les supprimer du corpus afin d’améliorer nos résultats lors des recherches.</p>
 <ul>
     <li><code>7678.txt : a b c … aa ab ac … aaa aab aac … azx azy az</code></li>
