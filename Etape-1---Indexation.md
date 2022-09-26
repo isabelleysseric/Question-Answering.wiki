@@ -1,7 +1,9 @@
-## Etape 1 - Indexation
 <p><i>( Voir fichier recherche_infos.py et annexe - Résultats )</i></p>
+
 <p>Nous avons opté pour l’approche avec un corpus de texte, plus précisément le corpus de Wikipédia. Ce corpus est disponible gratuitement sur internet.</p>
+
 <p>Ce corpus contient 70 000 articles de Wikipédia sous format texte. Nous utilisons la librairie Whoosh pour créer l’index inversé à partir de ce corpus.</p>
+
 <code>Corpus:</code><br/>
 <code> &nbsp; &nbsp; 0.txt</code><br/>
 <code> &nbsp; &nbsp; 1.txt</code><br/>
