@@ -35,8 +35,9 @@
 <br/>
 
 <p>Pour se faire, nous avons besoin d’organiser le corpus sous forme de liste de documents afin de faciliter l’indexation et de la stocker pour éviter de la reproduire à chaque exécution. Le fichier de cette liste se nomme list_docs.txt et se trouve dans le dossier principal. Chaque document est enregistré dans la forme:</p>
-<code>{"title": … , "content": … , "path": … }</code>
+<code>{"title": … , "content": … , "path": … }</code><br/>
 <br/>
+
 <p>Ensuite, nous définissons un schéma pour ranger nos documents dans l’index inversé en passant le contenu des documents à l’analyseur de type stemming.</p>
 <code>stem = StemmingAnalyzer()</code><br/>
 <code>schema = Schema(</code><br/>
@@ -45,6 +46,7 @@
 <code> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; path = ID(unique=True, stored=True)</code><br/>
 <code> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; )</code><br/>
 <br/>
+
 <p>Puis une boucle nous permet d’indexer tous les documents du corpus selon le schéma définit plus tôt.</p>
 <code>for doc in list_docs:</code><br/>
 <code> &nbsp; &nbsp; writer.add_document( title = doc["title"],</code><br/>
@@ -52,6 +54,7 @@
 <code> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; path = doc["path"]</code><br/>
 <code> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; )</code><br/>
 <br/>
+
 <p>Et pour finir, en visualisant quelques lignes de l’index inversé, on a constaté que 2 documents, le <code>7678.txt</code> et le <code>29468.txt</code>, étaient soient l’alphabet en majuscule en 12 répétitions, soit des combinaisons de lettres alphabétiques d’au plus 3 lettres. On a pris la décision de les supprimer du corpus afin d’améliorer nos résultats lors des recherches.</p>
 <ul>
     <li><code>7678.txt : a b c … aa ab ac … aaa aab aac … azx azy az</code></li>
@@ -86,6 +89,7 @@
 <code>W What is the title of Stephen King's latest book?</code><br/>
 <code>B What does OECD stand for?</code><br/>
 <code>O Who makes Netscape Communicator?</code><br/>
+<br/>
 
 <p>Nous avons simplifié les labels pour en garder les plus génériques en regroupant certaines catégories similaires comme dans le tableau suivant. Ici, le nom de nos catégories et leur correspondance en chiffres. Nous nous sommes basés sur les catégories des acétates du cours de Jurafsky [06]</p>
 <code>'P' : 1 # Human 'A' : 2 # Numeric</code><br/>
@@ -115,6 +119,7 @@
 <p>Pour la liste des mots principaux de la question, on a supprimé les mots inutiles comme les mots outils (stopwords), les symboles de ponctuation, les déterminants et les verbes auxiliaires comme “être” et “avoir” et on s’est assuré de renvoyer une liste de mots en minuscules.</p>
 <code> &nbsp;  &nbsp; [ 'who', 'is', 'the', 'president', 'of', 'the', 'united', 'states', '?' ]</code><br/>
 <code> &nbsp;-> [ 'president', 'united', 'states' ]</code><br/>
+<br/>
 
 ## Etape 3 -  Recherche de passages textuels
 <code>Enter a question:</code> <code>Who is the president of the united states ?</code><br/>
@@ -155,6 +160,7 @@
 <code>'PRODUCT' : QuestionType.E 'QUANTITY' : QuestionType.N</code></br>
 <code>'EVENT' : QuestionType.E 'ORDINAL' : QuestionType.N</code></br>
 <code>'WORK_OF_ART' : QuestionType.H 'CARDINAL' : QuestionType.D</code></br>
+<br/>
 
 <p>Pour chaque extrait obtenu avec la librairie Whoosh,on regarde si une des NER (Entités nommées) correspond à celle de la question donnée en entrée. Si oui, l’extrait est donné comme réponse, sinon il passe à un autre extrait. Si aucun des extraits ne correspond au NER de la question alors, le système renvoie aucune réponse.</p>
 <p>
