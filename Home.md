@@ -149,11 +149,13 @@
 
 
 ## Etape 4 -  Extraction de réponses
-<p><i>( Voir fichier recherche_infos.py ou annexe - Résultats )</i></p>
-<code>Enter a question:</code> <code>who is the president of the united states ? </code>
+<p><i>( Voir fichier recherche_infos.py ou annexe - Résultats )</i></p><br/>
+
+<code>Enter a question:</code> <code>who is the president of the united states ? </code><br/>
 <br/>
 
-<p>Après la priorisation des passages, on traite ces résultats en fonction du type de la question. Pour ce faire, on utilise Spacy afin de détecter les entités nommées des extraits. </p>
+<p>Après la priorisation des passages, on traite ces résultats en fonction du type de la question. Pour ce faire, on utilise Spacy afin de détecter les entités nommées des extraits. </p><br/>
+
 <p>Ici, nous avons la correspondance des entité-nommés de Spacy avec celle de notre classe QuestionType.</p>
 <code>'PERSON' : QuestionType.H 'LAW' : QuestionType.D</code></br>
 <code>'NORP' : QuestionType.L 'LANGUAGE' QuestionType.D</code></br>
