@@ -102,9 +102,9 @@
 <br/>
 
 <p>On accomplit cette tâche en utilisant un classificateur RNN avec une couche d’embedding, une couche de LSTM bidirectionnel et une couche Dense pour déterminer le type de question.</p>
-<code>L = 0 # Location H = 1 # Human N = 2 # Numeric E = 3 # Entity</code><br/><br/>
-<code>Score:[[8.3583714e-03 9.8471791e-01 1.9226498e-04 5.6428262e-03 1.0886363e-03]]</code><br/><br/>
-<code>Question Type: QuestionType.H</code><br/><br/>
+<code>L = 0 # Location H = 1 # Human N = 2 # Numeric E = 3 # Entity</code><br/>
+<code>Score:[[8.3583714e-03 9.8471791e-01 1.9226498e-04 5.6428262e-03 1.0886363e-03]]</code><br/>
+<code>Question Type: QuestionType.H</code><br/>
 <br/>
 
 ### Extraction des termes de requête
@@ -118,7 +118,7 @@
 </ul>
 <br/>
 
-<p>Pour la liste des mots principaux de la question, on a supprimé les mots inutiles comme les mots outils (stopwords), les symboles de ponctuation, les déterminants et les verbes auxiliaires comme “être” et “avoir” et on s’est assuré de renvoyer une liste de mots en minuscules.</p>
+<p>Pour la liste des mots principaux de la question, on a supprimé les mots inutiles comme les mots outils (stopwords), les symboles de ponctuation, les déterminants et les verbes auxiliaires comme “être” et “avoir” et on s’est assuré de renvoyer une liste de mots en minuscules.</p><br/>
 <code> &nbsp;  &nbsp; [ 'who', 'is', 'the', 'president', 'of', 'the', 'united', 'states', '?' ]</code><br/>
 <code> &nbsp;-> [ 'president', 'united', 'states' ]</code><br/>
 <br/>
@@ -152,7 +152,6 @@
 <p><i>( Voir fichier recherche_infos.py ou annexe - Résultats )</i></p><br/>
 
 <code>Enter a question:</code> <code>who is the president of the united states ?</code><br/>
-<br/>
 
 <p>Après la priorisation des passages, on traite ces résultats en fonction du type de la question. Pour ce faire, on utilise Spacy afin de détecter les entités nommées des extraits. </p><br/>
 <br/>
@@ -216,7 +215,7 @@
 <br/>
 
 ### Étape 5 – Évaluation des réponses
-<p>Prendre le temps d’essayer beaucoup de questions diverses et d’examiner les réponses pour s’assurer d’avoir un système beaucoup plus robuste et éviter d’avoir trop de réponses inattendues.</p>
+<p>Prendre le temps d’essayer beaucoup de questions diverses et d’examiner les réponses pour s’assurer d’avoir un système beaucoup plus robuste et éviter d’avoir trop de réponses inattendues.</p><br/>
 <br/>
 
 ## Annexes - Résultats
