@@ -1,1 +1,7 @@
-[Etape 5 - Évaluation des réponses](https://github.com/isabelleysseric/Question-Answering/wiki#etape-5----%C3%89valuation-des-r%C3%A9ponses)
+<p><i>( Voir fichier rnn_classifier.py ou annexe - Résultats )</i></p>
+
+<p>Pour évaluer les réponses, nous avons privilégié l’humain afin de s’assurer que les réponses étaient formulées correctement et qu’elles correspondaient bien à nos attentes. Et en effet, la bonne réponse se trouve bien dans l’extrait donné.</p>
+<p>
+  <img src="https://github.com/isabelleysseric/Question-Answering/blob/master/images/nlp-qa-etape5.png" />
+</p>
+<br/>
