@@ -7,7 +7,7 @@
 ## Introduction
 
 ### Mise en situation
-<p>Nous avons choisi de faire la question #3 de l’énoncé du travail pratique #3. Celle-ci demandait de reproduire le système de questions/réponses dans le langage Java du livre Taming Text [01] et de le reproduire en Python.</p>
+<p>Reproduire le système de questions/réponses dans le langage Java du livre Taming Text [01] et de le reproduire en Python.</p>
 <p>Comme données, nous avons utilisé un sous-ensemble des données de Wikipédia [02] afin d’avoir un corpus gratuit et non un moteur de recherche qui utilise l’API de Google qui est payante.</p>
 <p>Nous avons utilisé l'environnement de développement PyCharm [03] avec la version 3.7 de Python, la librairie Whoosh [04] comme moteur de recherche dans notre corpus et Spacy [05] pour les entités nommées.</p>
 <p>Pour le développement du système, nous avons utilisé la méthode du livre Taming Text pour le construire</p>
