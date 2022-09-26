@@ -9,7 +9,7 @@
 
 **Dossiers**
 
-* [Etape 1 - Indexation](https://github.com/isabelleysseric/Question-Answering/wiki#etape-1---indexation)
+* [Etape 1 - Indexation](https://github.com/isabelleysseric/Question-Answering/wiki/Etape-1---Indexation)
 * [Etape 2 - Traitement des questions](https://github.com/isabelleysseric/Question-Answering/wiki#etape-2---traitement-des-questions)]
 * [Etape 3 - Recherche de passages textuels](https://github.com/isabelleysseric/Question-Answering/wiki#etape-3----recherche-de-passages-textuels)
 * [Etape 4 - Extraction de réponses](https://github.com/isabelleysseric/Question-Answering/wiki#etape-4----extraction-de-r%C3%A9ponses)
