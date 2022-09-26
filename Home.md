@@ -1,6 +1,4 @@
 # Système de Question / Réponse
-## Automne 2020
-### Équipe: Isabelle Eysseric, Nicolas Garde, David Poisson
 <br/>
 
 
