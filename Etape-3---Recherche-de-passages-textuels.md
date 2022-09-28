@@ -6,7 +6,7 @@
 ### Segmentation
 <p><i>( Voir fichier recherche_infos.py ou annexe - Résultats )</i></p>
 <p align="justify">On utilise la fenêtre de mot (highlighting) de la librairie Whoosh. Elle nous sort les passages contenant les mots clé.</p>
-<p align="center">
+<p align="justify">
   <img src="https://github.com/isabelleysseric/Question-Answering/blob/master/images/nlp-qa-etape3-segmentation.png" />
 </p>  
 <br/>
