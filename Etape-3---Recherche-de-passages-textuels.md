@@ -5,19 +5,19 @@
 
 ### Segmentation
 <p><i>( Voir fichier recherche_infos.py ou annexe - Résultats )</i></p>
-<p>On utilise la fenêtre de mot (highlighting) de la librairie Whoosh. Elle nous sort les passages contenant les mots clé.</p>
-<p>
+<p align="justify">On utilise la fenêtre de mot (highlighting) de la librairie Whoosh. Elle nous sort les passages contenant les mots clé.</p>
+<p align="center">
   <img src="https://github.com/isabelleysseric/Question-Answering/blob/master/images/nlp-qa-etape3-segmentation.png" />
 </p>  
 <br/>
 
 ### Priorisation des passages
 <p><i>( Voir fichier recherche_infos.py ou annexe - Résultats )</i></p>
-<p>À l’aide de l’algorithme inclue dans la librairie Whoosh, on attribue des scores à chaque passage et on récupère celui qui a le plus haut score. Elle nous trie les passages les plus probables de la requête en fonction du nombre de mots clé dans celui-ci.</p>
-<p>
+<p align="justify">À l’aide de l’algorithme inclue dans la librairie Whoosh, on attribue des scores à chaque passage et on récupère celui qui a le plus haut score. Elle nous trie les passages les plus probables de la requête en fonction du nombre de mots clé dans celui-ci.</p>
+<p align="center">
   <img src="https://github.com/isabelleysseric/Question-Answering/blob/master/images/nlp-qa-etape3-priorisation1.png" />
 </p> 
-<p>
+<p align="center">
   <img src="https://github.com/isabelleysseric/Question-Answering/blob/master/images/nlp-qa-etape3-priorisation2.png" />
 </p>
 
