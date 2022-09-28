@@ -3,7 +3,7 @@
 
 ### Détection du type de réponse
 <p align="justify"><i>( Voir fichier question_analizer.py et annexe - Résultats )</i></p>
-<p>On essaie de déterminer si la question est de type LOCATION, HUMAN, NUMERIC, ENTITY en utilisant un enum permettant de remplacer les catégories par des nombres. Nous avons réduit le nombre de catégorie pour améliorer le score de la classification de nos questions. Nous sommes passés de 14 à seulement 4 labels.</p>
+<p align="justify">On essaie de déterminer si la question est de type LOCATION, HUMAN, NUMERIC, ENTITY en utilisant un enum permettant de remplacer les catégories par des nombres. Nous avons réduit le nombre de catégorie pour améliorer le score de la classification de nos questions. Nous sommes passés de 14 à seulement 4 labels.</p>
 <p align="center">
   <img src="https://github.com/isabelleysseric/Question-Answering/blob/master/images/nlp-qa-etape2.png" />
 </p>
