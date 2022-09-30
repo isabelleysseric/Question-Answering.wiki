@@ -1,3 +1,12 @@
+&nbsp; • &nbsp;[Question-Answering](https://github.com/isabelleysseric/Question-Answering) (GitHub)
+&nbsp; • &nbsp;[Question-Answering](https://github.com/isabelleysseric/Question-Answering/wiki) (Wiki)
+&nbsp; • &nbsp;[isabelleysseric.com](https://isabelleysseric.com) (Portfolio)
+&nbsp; • &nbsp;[isabelle-eysseric](https://www.linkedin.com/in/isabelle-eysseric/) (Linkedin)
+&nbsp; • &nbsp;[isabelleysseric](https://hub.docker.com/u/isabelleysseric) (Docker)
+<br/>
+<br/>
+
+
 <p><i>( Voir fichier recherche_infos.py et annexe - Résultats )</i></p>
 
 <p align="justify">Nous avons opté pour l’approche avec un corpus de texte, plus précisément le corpus de Wikipédia. Ce corpus est disponible gratuitement sur internet.</p>
