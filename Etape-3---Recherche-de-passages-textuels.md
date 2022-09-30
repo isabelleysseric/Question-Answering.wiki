@@ -1,3 +1,12 @@
+[Question-Answering](https://github.com/isabelleysseric/Question-Answering) (GitHub)
+&nbsp; • &nbsp;[Question-Answering](https://github.com/isabelleysseric/Question-Answering/wiki) (Wiki)
+&nbsp; • &nbsp;[isabelleysseric.com](https://isabelleysseric.com) (Portfolio)
+&nbsp; • &nbsp;[isabelle-eysseric](https://www.linkedin.com/in/isabelle-eysseric/) (Linkedin)
+&nbsp; • &nbsp;[isabelleysseric](https://hub.docker.com/u/isabelleysseric) (Docker)
+<br/>
+<br/>
+
+
 <code>Enter a question:</code> <code>Who is the president of the united states ?</code><br/>
 <code>Requête:</code> <code>(content:presid AND content:unit AND content:state)</code><br/>
 <code>Nombre de documents retourné:</code> <code>936</code><br/>
