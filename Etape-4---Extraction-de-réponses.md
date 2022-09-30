@@ -1,3 +1,12 @@
+[Question-Answering](https://github.com/isabelleysseric/Question-Answering) (GitHub)
+&nbsp; • &nbsp;[Question-Answering](https://github.com/isabelleysseric/Question-Answering/wiki) (Wiki)
+&nbsp; • &nbsp;[isabelleysseric.com](https://isabelleysseric.com) (Portfolio)
+&nbsp; • &nbsp;[isabelle-eysseric](https://www.linkedin.com/in/isabelle-eysseric/) (Linkedin)
+&nbsp; • &nbsp;[isabelleysseric](https://hub.docker.com/u/isabelleysseric) (Docker)
+<br/>
+<br/>
+
+
 <p><i>( Voir fichier recherche_infos.py ou annexe - Résultats )</i></p>
 
 <code>Enter a question:</code> <code>who is the president of the united states ?</code><br/>
