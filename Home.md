@@ -9,6 +9,14 @@
 <br/>
 
 
+## Equipe
+- Isabelle Eysseric
+- Nicolas Garde
+- David Poisson
+<br/>
+<br/>
+
+
 ## Introduction
 
 ### Mise en situation
