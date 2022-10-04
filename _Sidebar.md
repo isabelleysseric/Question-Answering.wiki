@@ -1,6 +1,7 @@
 **Wiki**
 
 * [Home](https://github.com/isabelleysseric/Question-Answering/wiki)
+    * [Équipe](https://github.com/isabelleysseric/Question-Answering/wiki#equipe)
     * [Introduction](https://github.com/isabelleysseric/Question-Answering/wiki#introduction)
     * [Conclusion](https://github.com/isabelleysseric/Question-Answering/wiki#conclusion)
     * [Annexes - Résultats](https://github.com/isabelleysseric/Question-Answering/wiki#annexes---résultats)
