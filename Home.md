@@ -12,9 +12,9 @@
 
 
 ## Equipe
-- Isabelle Eysseric
-- Nicolas Garde
+- [Isabelle Eysseric](https://github.com/isabelleysseric)
 - David Poisson
+- Nicolas Garde
 <br/>
 <br/>
 
