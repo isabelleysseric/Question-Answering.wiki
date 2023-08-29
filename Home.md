@@ -1,4 +1,4 @@
-# Système de Question / Réponse
+# Système de Question / Réponse avec corpus Wikipedia
 
 <p align='center'>
   <a href="https://github.com/isabelleysseric/Question-Answering">Question-Answering</a> (GitHub)
